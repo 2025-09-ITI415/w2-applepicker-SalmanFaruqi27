@@ -168,7 +168,7 @@ Rigidbody:
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
   m_UseGravity: 0
-  m_IsKinematic: 0
+  m_IsKinematic: 1
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
@@ -184,8 +184,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95cd5fc3b4638d24d9764f5b9aeecbb7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  applePrefab: {fileID: 0}
-  speed: 1
+  applePrefab: {fileID: 6071397556771318963, guid: 0f7fa920dfc76dd44b67739379ca42a5, type: 3}
+  speed: -20
   leftAndRightEdge: 24
   changeDirChance: 0.1
   appleDropDelay: 1
