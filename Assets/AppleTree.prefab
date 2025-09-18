@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7756999723740822148}
   - component: {fileID: 4295442390660498862}
   - component: {fileID: 4663081391301516953}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Trunk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121,7 +121,7 @@ GameObject:
   - component: {fileID: 6989475258948174617}
   - component: {fileID: 4556037634826948436}
   - component: {fileID: 3853885647852932640}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: AppleTree
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -201,7 +201,7 @@ GameObject:
   - component: {fileID: 4525547107985123639}
   - component: {fileID: 3039553394939383559}
   - component: {fileID: 893340789313465948}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Leaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
